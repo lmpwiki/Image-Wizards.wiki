@@ -6,5 +6,7 @@ In photography, color is everything. It is what gives life to the image. Images,
 **Image Wizards**
 
 **Business Address:** Image Wizards, LLC 105 Rogers Road Lexington, NC 27292 US
+
 **Business Phone:** 336.283.8679
+
 **Business Email:** info@imagewizards.com 
